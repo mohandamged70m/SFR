@@ -1,0 +1,15 @@
+# dependencies and build output
+node_modules/
+.next/
+out/
+build/
+
+# env files (keep the example template)
+.env
+.env.*
+!.env.example
+
+# misc
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
